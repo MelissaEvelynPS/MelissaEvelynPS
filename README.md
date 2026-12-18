@@ -1,7 +1,7 @@
 # Bem vindos! Meu nome é Melissa! 👋
 
 <div align="center">
-  <img src="/oneshot-refuge.gif" alt="GIF OneShot" width="50%"/>
+  <img src="/oneshot-refuge.gif" alt="GIF OneShot" width="40%"/>
 </div>
 
 ## 🚀 Sobre Mim
