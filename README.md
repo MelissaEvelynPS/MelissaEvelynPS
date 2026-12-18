@@ -1,5 +1,9 @@
 # Bem vindos! Meu nome é Melissa! 👋
 
+<div align="center">
+  <img src="/oneshot-therefuge.gif" alt="GIF OneShot" width="80%"/>
+</div>
+
 ## 🚀 Sobre Mim
 Sou estudante de **Análise e Desenvolvimento de Sistemas** na UNINASSAU e tenho grande paixão por aprendizado. 
 - 🎓 Cursando Análise e Desenvolvimento de Sistemas (UNINASSAU)
